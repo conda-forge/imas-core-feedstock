@@ -1,5 +1,5 @@
 context:
-  version: "5.7.3"
+  version: "5.7.4"
 
 recipe:
   name: imas-core
@@ -7,13 +7,13 @@ recipe:
 
 source:
   - url: https://github.com/iterorganization/IMAS-Core/archive/refs/tags/${{ version }}.tar.gz
-    sha256: bf0580ab9084983a142a2f3f996acb1d7b69965f1f5b15b2e15de99cdc4c59b0
+    sha256: 4de263ad1a9368b0aac0d819369520dd4ac08db379bef18f6fc1976e3b972322
     patches:
       - patches/change-python-init.patch
       - patches/hdf5-global-target-fallback.patch
 
 build:
-  number: 2
+  number: 0
 
 outputs:
   # Core library
